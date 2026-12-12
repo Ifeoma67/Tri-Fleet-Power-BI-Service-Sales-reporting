@@ -38,6 +38,6 @@ The app provides the route to the report. RLS controls which sales records assig
 
 ## Data and interpretation
 
-Source: Tri-Fleet case-study workbook, January 2003 to May 2005. Recorded sales sum the source sales field across all order statuses, including cancelled orders. For scorecard comparisons, use a matching annual period and define which order statuses qualify. The dashboard preview displays customer business names. Review whether the supplied case-study image can be shared as-is before publishing it publicly.
+Source: Tri-Fleet case-study workbook, January 2003 to May 2005. Recorded sales sum the source sales field across all order statuses, including cancelled orders. For scorecard comparisons, use a matching annual period and define which order statuses qualify. The dashboard preview displays customer business names.
 
-**Author:** Ifeoma Chinyere Edeh | MSc Data Science
+**Author:** Ifeoma Chinyere Edeh | MSc Data Science | Data Analyst
